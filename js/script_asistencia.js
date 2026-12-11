@@ -173,9 +173,9 @@ document.getElementById('miFormularioDAsistencia').addEventListener('submit', as
             return;
         }
 
-    if (grupo === "EDCIP10926") {
+    if (grupo === "EDCIP11126") {
       tipo = "Grupo_1";
-    }else if (grupo === "EDCIP30926") {
+    }else if (grupo === "EDCIP31126") {
       tipo = "Grupo_2";
     }
     // Si el código (folio) no esta en Google Sheets , se guarda
