@@ -129,6 +129,7 @@ function ocultarTodo() {
 botonRegistro.addEventListener('click', () => {
   //document.getElementById("tituloFormulario").style.display = "block";
   //document.getElementById("miFormulario").style.display = "block";
+  document.getElementById("contenedor_feliz_navidad").style.display = "none";
   document.getElementById("contenedor_collage_unidades").style.display = "none";
   document.getElementById("imaUnidad0").style.display = "none";
   document.getElementById("mensaje_bienvenida").style.display = "none";
